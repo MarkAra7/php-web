@@ -42,28 +42,24 @@
         {
             return $this->languages;
         }
-function __construct($name,$email,$languages){
-$this->name = $name;
-$this->email = $email;
-$this->languages=$languages;
-}
-
+        function __construct($name, $email, $languages)
+        {
+            $this->name = $name;
+            $this->email = $email;
+            $this->languages = $languages;
+        }
     }
 
 
-    $person = new Person("Peteris","peteris123@gmail.com",["Java", "C#"]);
-    $person1=new Person("Janis","janis789@gmail.com",["Java", "Ruby", "Rust"])
- 
+    $person = new Person("Peteris", "peteris123@gmail.com", ["Java", "C#"]);
+    $person1 = new Person("Janis", "janis789@gmail.com", ["Java", "Ruby", "Rust"]);
 
 
 
 
 
-class PersonCollection {
 
-
-
-}
+    class PersonCollection {}
 
 
 
