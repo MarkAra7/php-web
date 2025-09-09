@@ -59,7 +59,34 @@
 
 
 
-    class PersonCollection {}
+    class PersonCollection {
+
+ private array $people = [];
+
+
+    public function addPerson(Person $person)
+    {
+        $this->people[] = $person;
+    }
+
+   public function getAll(): array
+    {
+        return $this->people;
+    }
+
+
+     public function findByName(string $name): ?Person
+    {
+        foreach ($this->people as $person) {
+            if ($person->get_name() === $name) {
+                return $person;
+            }
+        }
+        return null;
+    }
+
+    
+    }
 
 
 
