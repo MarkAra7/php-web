@@ -8,6 +8,66 @@
 <body>
 
     <?php
+
+    class Person
+    {
+
+        public $name;
+        public $email;
+        public array $languages;
+
+        function set_name($name)
+        {
+            $this->name = $name;
+        }
+        function get_name()
+        {
+            return $this->name;
+        }
+
+        function set_email($email)
+        {
+            $this->email = $email;
+        }
+        function get_email()
+        {
+            return $this->email;
+        }
+
+        function set_languages($languages)
+        {
+            $this->languages = $languages;
+        }
+        function get_languages()
+        {
+            return $this->languages;
+        }
+function __construct($name,$email,$languages){
+$this->name = $name;
+$this->email = $email;
+$this->languages=$languages;
+}
+
+    }
+
+
+    $person = new Person("Peteris","peteris123@gmail.com",["Java", "C#"]);
+    $person1=new Person("Janis","janis789@gmail.com",["Java", "Ruby", "Rust"])
+ 
+
+
+
+
+
+class PersonCollection {
+
+
+
+}
+
+
+
+
     $people = [
 
         [
@@ -20,7 +80,7 @@
             "E-pasts" => "janis789@gmail.com",
             "Valodas" => array("Java", "Ruby", "Rust")
         ],
-    
+
         [
             "Name" => "Reinis",
             "E-pasts" => "reinis234@gmail.com",
